@@ -1,0 +1,21 @@
+{
+  "creators": [
+    {
+      "name": "Dover, Jeremy M.",
+	  "orcid": "0009-0006-4458-5380"
+    }
+  ],
+  "title": "Bi-quadric fibrations: a dataset",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "cc0-1.0",
+  "upload_type": "dataset",
+  "language": "eng",
+  "keywords": [
+    "finite geometry",
+    "translation planes",
+    "spreads",
+    "regulus",
+	"hyperbolic quadric"
+  ]
+}

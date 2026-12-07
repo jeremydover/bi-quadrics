@@ -1,0 +1,16 @@
+{"id":"czerwinskiOakden","type":"catalog","description":"source-descriptions/czerwinskiOakden.md","implementation":"implementations/czerwinskiOakden.m"}
+{"id":"mathonRoyle","type":"catalog","description":"source-descriptions/mathonRoyle.md","implementation":"implementations/mathonRoyle.m"}
+{"id":"mcKayRoyle","type":"catalog","description":"source-descriptions/mcKayRoyle.md","implementation":"implementations/mcKayRoyle.m"}
+{"id":"heimbeckQuaternion","type":"catalog","description":"source-descriptions/heimbeckQuaternion.md","implementation":"implementations/heimbeckQuaternion.m"}
+{"id":"masonSL29","type":"catalog","description":"source-descriptions/masonSL29.md","implementation":"implementations/masonSL29.m"}
+
+{"id":"biRegulusSwitch","type":"transform","description":"source-descriptions/biRegulusSwitch.md","implementation":"implementations/biRegulusSwitch.m"}
+
+{"id":"diagonalBiquadricFibration","type":"construction","description":"source-descriptions/diagonalBiquadricFibration.md","implementation":"implementations/diagonalBiquadricFibration.m"}
+{"id":"biquadricFibration","type":"construction","description":"source-descriptions/biquadricFibration.md","implementation":"implementations/biquadricFibration.m"}
+{"id":"exceptionalNearfield","type":"construction","description":"source-descriptions/exceptionalNearfield.md","implementation":"implementations/exceptionalNearfield.m"}
+{"id":"raoRodabaughWilkeZemmer","type":"construction","description":"source-descriptions/raoRodabaughWilkeZemmer.md","implementation":"implementations/raoRodabaughWilkeZemmer.m"}
+{"id":"subregular2d","type":"construction","description":"source-descriptions/subregular2d.md","implementation":"implementations/subregular2d.m"}
+{"id":"hHyperbolicFibration","type":"construction","description":"source-descriptions/hHyperbolicFibration.md","implementation":"implementations/hHyperbolicFibration.m"}
+{"id":"j1HyperbolicFibration","type":"construction","description":"source-descriptions/j1HyperbolicFibration.md","implementation":"implementations/j1HyperbolicFibration.m"}
+{"id":"j2HyperbolicFibration","type":"construction","description":"source-descriptions/j2HyperbolicFibration.md","implementation":"implementations/j2HyperbolicFibration.m"}
